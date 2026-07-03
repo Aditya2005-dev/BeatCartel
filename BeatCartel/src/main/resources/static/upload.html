@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Upload Page</title>
+    <link rel="Stylesheet" href="Style.css">
+    
+</head>
+
+<body>
+
+    <h1>Upload Portal</h1>
+    <p>Upload your music and contribute to our community.</p>
+
+    <form id="uploadForm">
+
+        <label for="uid">User ID:</label>
+        <input type="number" id="uid" name="userId"><br><br>
+
+        <label for="uname">Artist Name:</label>
+        <input type="text" id="uname" name="artistName"><br><br>
+
+        <label for="bname">Beat Name:</label>
+        <input type="text" id="bname" name="beatName"><br><br>
+
+        <label for="genre">Genre:</label>
+        <select id="genre" name="genre">
+            <option value="">--Select Genre--</option>
+            <option value="Pop">Pop</option>
+            <option value="Hip-Hop">Hip-Hop</option>
+            <option value="R&B">R&B</option>
+            <option value="Trap">Trap</option>
+            <option value="Lo-Fi">Lo-Fi</option>
+            <option value="Drill">Drill</option>
+            <option value="EDM">EDM</option>
+        </select>
+        <br><br>
+
+        <label for="mus">Add Beat:</label>
+        <input type="file" id="mus" name="audioFile" accept=".mp3,.wav,audio/*">
+        <br><br>
+
+        <button type="submit">Upload</button>
+
+    </form>
+
+    <h4 id="status"></h4>
+
+    <h3>Explore Music Dashboard</h3>
+        <a href="dashboard.html">
+            <button>Explore</button>
+        </a>
+
+        <script src = "Script.js"></script>
+
+</body>
+
+</html>
